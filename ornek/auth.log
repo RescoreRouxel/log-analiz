@@ -1,0 +1,11 @@
+Dec 27 02:55:10 sunucu sshd[801]: Accepted publickey for ayse from 192.0.2.15 port 50122 ssh2
+Dec 27 03:12:01 sunucu sshd[912]: Failed password for root from 203.0.113.44 port 41000 ssh2
+Dec 27 03:12:04 sunucu sshd[912]: message repeated 11 times: [ Failed password for root from 203.0.113.44 port 41000 ssh2]
+Dec 27 03:13:20 sunucu sshd[915]: Accepted password for root from 203.0.113.44 port 41090 ssh2
+Dec 27 04:01:02 sunucu sshd[930]: Failed password for invalid user admin from 198.51.100.23 port 5101 ssh2
+Dec 27 04:01:09 sunucu sshd[931]: Failed password for invalid user test from 198.51.100.23 port 5102 ssh2
+Dec 27 04:01:15 sunucu sshd[932]: Failed password for invalid user oracle from 198.51.100.23 port 5103 ssh2
+Dec 27 04:01:22 sunucu sshd[933]: Failed password for invalid user git from 198.51.100.23 port 5104 ssh2
+Dec 27 04:01:30 sunucu sshd[934]: Failed password for invalid user deploy from 198.51.100.23 port 5105 ssh2
+Dec 27 09:14:41 sunucu sshd[988]: Failed password for ayse from 192.0.2.15 port 50980 ssh2
+Dec 27 09:14:50 sunucu sshd[988]: Accepted password for ayse from 192.0.2.15 port 50980 ssh2
